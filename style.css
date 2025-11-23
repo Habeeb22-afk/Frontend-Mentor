@@ -1,0 +1,65 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;;
+}
+
+body {
+    text-align: center;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-image: url('background-desktop.png');
+}
+
+header {
+    font-size: 12px;
+}
+
+.congrats {
+    font-size: 24px;
+}
+
+.congrats h1 span {
+    color: rgb(245, 63, 63);
+    text-shadow: red;
+}
+
+.s-congrats {
+    color: rgb(206, 179, 179);
+}
+
+.s-congrats p span {
+    color: rgb(245, 63, 63);
+}
+
+.ticket {
+  width: 300px;
+  padding: 20px;
+  margin-top: 60px;
+  margin-bottom: 50px;
+  margin-left: 450px;
+  border-style: double;
+  border-color: rgb(148, 141, 141);
+  height: 100px;
+  background-color: rgba(255, 255, 255, 0.13);
+  color: white;
+  border-radius: 10px;
+  position: absolute;
+
+  
+}
+
+.ticket .profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.ticket .profile img {
+  width: 40px;
+  height: 40px;
+  border-radius: 25%;
+}
